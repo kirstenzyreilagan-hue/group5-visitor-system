@@ -1,6 +1,6 @@
 // mobile/src/api.js - MOCK=true works without XAMPP. For live: MOCK=false and BASE = http://YOUR-PC-IP/group5-visitor-system/api
 const MOCK = true;
-const BASE = 'http://192.168.1.100/group5-visitor-system/api';
+const BASE = 'http://192.168.254.108/group5-visitor-system/api';
 const now = () => new Date().toISOString().slice(0, 19).replace('T', ' ');
 const passes = Array.from({ length: 10 }, (_, i) => ({ pass_id: i + 1, pass_code: 'P-' + String(i + 1).padStart(3, '0'), status: 'available' }));
 const logs = []; let n = 1;
